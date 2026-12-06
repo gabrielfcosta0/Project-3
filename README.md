@@ -7,7 +7,7 @@ This project analyzes how keywords co-occur across 49 academic articles. The ana
 
 - `data/dataset.csv`: the keyword dataset, with one article per row and up to 12 keyword columns per article.
 - `Project 3.ipynb`: the full analysis, covering loading and cleaning the data, building the co-occurrence matrix, constructing the network, computing degree and strength, ranking keywords and pairs, and plotting degree against strength.
-- `report.md`: a written interpretation of the results.
+- `Project 3 Report.pdf`: a written report of the results.
 
 ## How to run
 
